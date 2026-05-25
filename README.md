@@ -51,8 +51,8 @@ MSF-LGBM/
 │   ├── exp_mcnemar_test.py        # McNemar test
 │   ├── exp_genetic_search.py      # Genetic algorithm verification
 │   └── exp_tsfresh_catch22.py    # Comparison with TSFresh/Catch22
-└── figures/                       # Pre-generated figures
-    └── fig_framework.py          # Generate Figure 1
+└── figures/                       # Figures
+    
 ```
 
 ## Requirements
